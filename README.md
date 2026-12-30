@@ -6,7 +6,7 @@
 
 **Building responsive experiences on the web and creative stories in motion.**
 
-📍 Bangladesh &nbsp; • &nbsp; 💼 [LinkedIn](https://linkedin.com/in/azharul-islam-748a79452)
+📍 Bangladesh &nbsp; • &nbsp; 💼 [LinkedIn](https://linkedin.com/in/azharul-islam-748a79452) &nbsp; • &nbsp; 👤 [Facebook](https://www.facebook.com/share/1CithTiqvD/)
 
 </div>
 
@@ -47,7 +47,7 @@ I also edit video and create motion graphics using Adobe After Effects, Premiere
 
 ## Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/azharul-islam-748a79452)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/azharul-islam-748a79452) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/share/1CithTiqvD/)
 
 ---
 
