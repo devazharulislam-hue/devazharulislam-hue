@@ -6,7 +6,7 @@
 
 **Building responsive experiences on the web and creative stories in motion.**
 
-📍 Bangladesh &nbsp; • &nbsp; 💼 [LinkedIn](https://linkedin.com/in/azharul-islam-748a79452) &nbsp; • &nbsp; 👤 [Facebook](https://www.facebook.com/share/1CithTiqvD/)
+📍 Bandar, Narayanganj, Bangladesh &nbsp; • &nbsp; 💼 [LinkedIn](https://linkedin.com/in/azharul-islam-748a79452) &nbsp; • &nbsp; 👤 [Facebook](https://www.facebook.com/share/1CithTiqvD/)
 
 </div>
 
